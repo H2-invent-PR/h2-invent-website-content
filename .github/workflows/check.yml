@@ -1,0 +1,39 @@
+name: Inhalte prüfen
+
+# Baut die Website mit den Inhalten dieses PRs. Bricht ab bei ungültigem Frontmatter,
+# fehlenden Bildern, fehlenden Alt-Texten oder URL-Kollisionen (Datei und Feld stehen im Log).
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: content
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ vars.BUILDER_REPO }}
+          token: ${{ secrets.BUILDER_REPO_TOKEN }}
+          path: builder
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: builder/.nvmrc
+          cache: npm
+          cache-dependency-path: builder/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        working-directory: builder
+      - run: npm run build
+        working-directory: builder
+        env:
+          CONTENT_DIR: ${{ github.workspace }}/content
+          NEXT_TELEMETRY_DISABLED: "1"
