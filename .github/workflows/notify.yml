@@ -1,0 +1,25 @@
+name: Website neu bauen
+
+# Nach jedem Merge nach main löst dieses Repo einen Neubau im Builder-Repo aus.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: repository_dispatch an das Builder-Repo
+        env:
+          # Fine-grained Token, nur für das Builder-Repo, Berechtigung "Contents: write"
+          GH_TOKEN: ${{ secrets.BUILDER_DISPATCH_TOKEN }}
+          BUILDER_REPO: ${{ vars.BUILDER_REPO }}
+          SHA: ${{ github.sha }}
+        run: |
+          gh api "repos/${BUILDER_REPO}/dispatches" \
+            -f event_type=content-updated \
+            -F "client_payload[sha]=${SHA}"
