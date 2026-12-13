@@ -18,4 +18,4 @@ Antworten auf häufige Fragen zum Messenger Element, den wir auf Basis von Matri
 - [Sicherheitsphrase in Element ändern](/tutorials/sicherheitsphrase-in-elements-aendern/)
 - [Matrix-Schlüsselsicherung zurücksetzen](/tutorials/matrix-schluesselsicherung-zuruecksetzen/)
 
-Mehr zu unserem Angebot rund um Matrix lesen Sie unter [Element Messenger](/dienstleistungen/element-messenger/).
+Mehr zu unserem Angebot rund um Matrix lesen Sie unter [Element Messenger](/loesungen/element-messenger/).
