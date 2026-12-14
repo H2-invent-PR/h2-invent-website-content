@@ -20,6 +20,10 @@ Dabei bleiben wir nicht bei der reinen Integration bestehender Technologien steh
 
 Unsere Kunden erhalten Zugang zu individualisierten Hightech-Prozessen und Technologien, wie man sie sonst nur von Großkonzernen kennt – gepaart mit der Agilität, den kurzen Entscheidungswegen und der persönlichen Integrität eines regionalen Unternehmens. Für Organisationen mit besonderem Schutzbedarf bedeutet das: ein Partner, der versteht, worauf es wirklich ankommt, und der jederzeit direkt ansprechbar ist.
 
+## Unsere Technologien
+
+Wir entwickeln mit PHP, Symfony, Go, Node.js, React und JavaScript und betreiben unsere Dienste mit Docker, Kubernetes, RKE2, Debian und Red Hat. Mehr dazu auf der Seite [Technologien](/ueber-uns/technologien/).
+
 ## H2 invent bietet zwei zentrale Produkte:
 
 **meetling**,  eine hochsichere Videokonferenzlösung für Unternehmen, Behörden und VS-Bereiche. H2 invent arbeitet mit führenden VS-Cloudanbietern zusammen und bietet Meetling auch als SaaS-Variante an. Funktionen wie Whiteboard, Notizen und Breakouträume sowie Browser-, Telefon- und App-Zugang erhöhen die Effizienz.
