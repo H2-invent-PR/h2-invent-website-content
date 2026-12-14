@@ -51,8 +51,10 @@ lassen den Build mit Datei und Feld abbrechen. Die Prüfung läuft bei jedem Pul
 
 | Typ | Name | Wert |
 |---|---|---|
-| Variable | `BUILDER_REPO` | z. B. `H2-invent/h2-invent-website-builder` |
+| Variable | `BUILDER_REPO` | `H2-invent-PR/h2-invent-website-builder` |
 | Secret | `BUILDER_REPO_TOKEN` | Fine-grained Token, nur Builder-Repo, „Contents: read“ |
 | Secret | `BUILDER_DISPATCH_TOKEN` | Fine-grained Token, nur Builder-Repo, „Contents: write“ (für repository_dispatch) |
+
+Die Tokens müssen für den Resource owner `H2-invent-PR` erstellt sein. Tokens von vor dem Umzug am 2026-12-14 (Owner `holzi1005`) gelten nicht mehr.
 
 Keine Zugangsdaten oder personenbezogenen Daten in Markdown-Dateien ablegen.
