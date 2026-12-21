@@ -1,6 +1,6 @@
 # Inhalte für h2-invent.com
 
-Dieses Repo enthält nur Inhalte als Markdown. Gestaltung, Code und Container liegen im Builder-Repo.
+Dieses Repo enthält Inhalte als Markdown und PDFs. Gestaltung, Code und Container liegen im Builder-Repo.
 Nach jedem Merge nach `main` wird die Website automatisch neu gebaut.
 
 ## Ordner
@@ -15,6 +15,10 @@ Nach jedem Merge nach `main` wird die Website automatisch neu gebaut.
 
 Slugs und Ordner in kebab-case (`a-z`, `0-9`, `-`). Bilder liegen neben der `index.md`
 und werden als `./bild.jpg` eingebunden. Externe Bilder sind nicht erlaubt.
+
+PDFs liegen ebenfalls neben der `index.md` und werden beim Build nach `/media/<datei>` kopiert.
+Links auf PDFs verwenden `/media/<datei>`. Dateinamen dürfen nur a-z, A-Z, 0-9, Punkt, Minus und Unterstrich
+enthalten und müssen in den öffentlichen Bereichen eindeutig sein. Die maximale Dateigröße beträgt 50 MB.
 
 ## Frontmatter
 
