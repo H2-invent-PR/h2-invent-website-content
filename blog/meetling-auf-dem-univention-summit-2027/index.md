@@ -9,7 +9,7 @@ tags:
   - vs-nfd
   - ki-generated
 image: ./header.svg
-imageAlt: "Messestand in einer hellen Industriehalle mit vier Personen am Counter. Eingeblendet sind das Univention-Logo mit dem Hinweis „Quelle: Univention GmbH“ sowie „Univention Summit 2027“, „20. und 21. Januar 2027“, „Alte Werft Bremen“ und „H2 invent | Meetling“."
+imageAlt: "Aquarellierte Illustration einer Veranstaltung in einer Industriehalle mit Gesprächsgruppen, einem Videokonferenzbildschirm und großen Fenstern zum Hafenpanorama. Oben stehen die Logos von meetling und Univention Summit sowie „20. + 21. Januar 2027 · Bremen“."
 author: "H2 invent"
 related:
   - "blog/meetling-release-15"
