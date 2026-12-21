@@ -9,7 +9,7 @@ tags:
   - vs-nfd
   - ki-generated
 image: ./header.svg
-imageAlt: "Helle Editorial-Grafik mit einem Laptop, drei abstrakten Konferenzteilnehmenden, einem Telefonhörer und einem lokalen Verarbeitungsgerät auf der rechten Seite; dezente Netzlinien, ein Schild und ein Schloss liegen im Hintergrund."
+imageAlt: "Messestand in einer hellen Industriehalle mit vier Personen am Counter. Eingeblendet sind das Univention-Logo mit dem Hinweis „Quelle: Univention GmbH“ sowie „Univention Summit 2027“, „20. und 21. Januar 2027“, „Alte Werft Bremen“ und „H2 invent | Meetling“."
 author: "H2 invent"
 related:
   - "blog/meetling-release-15"
