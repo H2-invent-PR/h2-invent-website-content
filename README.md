@@ -12,6 +12,7 @@ Nach jedem Merge nach `main` wird die Website automatisch neu gebaut.
 | `temp/<name>/index.md` | Impressum, Datenschutz, Aktionsseiten | Feld `url` |
 | `protect/<gruppe>/pages/<slug>/index.md` | Bereich nur für eine Keycloak-Gruppe | `/protect/<gruppe>/…` |
 | `protect/<gruppe>/files/` | Downloads für diese Gruppe | `/protect/<gruppe>/files/…` |
+| `forms/<id>.yaml` | Formulare, einbindbar in jede Seite | siehe [FORMULARE.md](FORMULARE.md) |
 
 Slugs und Ordner in kebab-case (`a-z`, `0-9`, `-`). Bilder liegen neben der `index.md`
 und werden als `./bild.jpg` eingebunden. Externe Bilder sind nicht erlaubt.
@@ -44,6 +45,18 @@ Zusätzlich:
 
 Unbekannte Felder, eine falsche Länge der `description`, fehlende Bilder oder Alt-Texte
 lassen den Build mit Datei und Feld abbrechen. Die Prüfung läuft bei jedem Pull Request.
+
+## Formulare
+
+Formulare werden in `forms/<id>.yaml` beschrieben und in einer Seite mit einem Block eingebunden:
+
+````markdown
+```form
+id: theme
+```
+````
+
+Zustellung per E-Mail oder Webhook. Anleitung mit allen Feldtypen: [FORMULARE.md](FORMULARE.md).
 
 ## Ablauf
 
